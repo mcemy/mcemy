@@ -28,17 +28,17 @@
   MY EXPERIENCE
 </h3>
 
-<b>Backend-focused developer with practical experience in automations, APIs and technical support.</b>
-I enjoy building reliable web solutions and integrated flows, while constantly improving my
-front-end, back-end and automation skills.<br><br>
+<b>Full-stack developer working with React, TypeScript and NestJS.</b>
+I build features end to end on an enterprise platform, from API rules to the screen people use.
+Outside work, I make games and bots.<br><br>
 
 <b>Core strengths:</b><br>
 <img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
-Backend-first mindset with experience in REST APIs and data modeling.<br>
+Complex forms, with validation rules shared between front-end and back-end.<br>
 <img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
-Hands-on with integrations, webhooks and workflow automation.<br>
+REST APIs, access rules and feature flags.<br>
 <img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
-Comfortable working across the stack when needed (front-end, back-end and infra support).
+Automated tests, refactoring and tracking down tricky bugs.
 
 </td>
 
@@ -48,19 +48,17 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
   SKILLS
 </h3>
 
-<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> WEB DESIGN</b><br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Modern Layouts &amp; Responsive Design<br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Navigation &amp; Visual Storytelling<br><br>
+<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> FRONT-END</b><br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> React, TypeScript &amp; Vite<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Forms, Validation &amp; Responsive Layouts<br><br>
 
-<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> AUTOMATION &amp; TOOLS</b><br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Web Automation &amp; Bot Development<br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> API Integration &amp; Script Building<br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Workflow Optimization &amp; Low-Code Solutions<br><br>
+<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> BACK-END</b><br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Node.js, NestJS &amp; REST APIs<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Unit &amp; Integration Testing<br><br>
 
-<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> DEVELOPMENT</b><br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Full-Stack Development (Front-end + Back-end)<br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Optimization &amp; Support<br>
-<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Programming &amp; Architecture Design
+<b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> AUTOMATION &amp; SIDE PROJECTS</b><br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> WhatsApp Bot with Scheduled Tasks<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Online Co-op Browser Game (up to 8 players)
 
 </td>
 </tr>
