@@ -32,7 +32,7 @@
 I build features end to end on an enterprise platform, from API rules to the screen people use.
 Outside work, I make games and bots.
 
-<b>Core strengths:</b><br>
+<b><img src="assets/cat-icon.png" width="20" height="20" align="absmiddle" alt="cat"/> Core strengths:</b><br>
 <img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/>
 Complex forms, with validation rules shared between front-end and back-end.<br>
 <img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/>
