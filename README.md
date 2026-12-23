@@ -213,7 +213,7 @@ Five Nights at Freddy's<br><br>
 </h2>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/mcemy/mcemy/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/mcemy/mcemy/output/github-contribution-grid-snake-dark.svg?v=2" alt="Snake animation" />
 </div>
 
 ---
