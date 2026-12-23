@@ -213,12 +213,6 @@ Five Nights at Freddy's<br><br>
 </h2>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/mcemy/mcemy/output/activity.svg" alt="Contribution Graph"/>
-</div>
-
-<br>
-
-<div align="center">
 <img src="https://raw.githubusercontent.com/mcemy/mcemy/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 

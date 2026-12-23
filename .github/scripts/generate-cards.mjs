@@ -1,11 +1,11 @@
-// Gera languages.svg e activity.svg. Uso: node generate-cards.mjs <usuario> <pasta>
+// Gera languages.svg. Uso: node generate-cards.mjs <usuario> <pasta>
 import fs from 'node:fs';
 import path from 'node:path';
 
 const [user, out = 'dist'] = process.argv.slice(2);
 if (!user) throw new Error('Informe o usuario do GitHub');
 
-const C = { bg: '#FFF0F5', text: '#2E2A25', border: '#E8DCCF', line: '#7AA6A1', point: '#FFD1DC' };
+const C = { bg: '#FFF0F5', text: '#2E2A25', border: '#E8DCCF' };
 const PALETTE = ['#7AA6A1', '#F4A9BC', '#C7A7CC', '#E0A458', '#5B7DB1', '#A3B18A', '#B5838D', '#8D7B68'];
 const FONT = `font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" fill="${C.text}"`;
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -47,34 +47,7 @@ async function languages() {
 <clipPath id="b"><rect x="20" y="50" width="280" height="10" rx="5"/></clipPath><g clip-path="url(#b)">${bar}</g>\n${items}`);
 }
 
-async function activity() {
-  const html = await (await get(`https://github.com/users/${user}/contributions`)).text();
-  const dates = {}, days = [];
-  for (const [tag] of html.matchAll(/<td[^>]*data-date=[^>]*>/g))
-    dates[tag.match(/ id="([^"]+)"/)[1]] = tag.match(/data-date="([^"]+)"/)[1];
-  for (const [, id, text] of html.matchAll(/<tool-tip[^>]*\sfor="([^"]+)"[^>]*>\s*([^<]*)/g)) {
-    const n = text.match(/^(No|[\d,]+) contribution/);
-    if (dates[id] && n) days.push({ date: dates[id], n: n[1] === 'No' ? 0 : Number(n[1].replace(/,/g, '')) });
-  }
-  if (days.length < 300) throw new Error('O formato da pagina de contribuicoes mudou');
-  const last = days.sort((a, b) => a.date.localeCompare(b.date)).slice(-31);
-  const W = 840, H = 300, L = 50, R = 20, T = 60, B = 45;
-  const step = Math.max(1, Math.ceil(Math.max(...last.map(d => d.n)) / 4)), max = step * 4;
-  const X = i => L + i * (W - L - R) / (last.length - 1), Y = n => H - B - n / max * (H - T - B);
-  const pts = last.map((d, i) => `${X(i).toFixed(1)},${Y(d.n).toFixed(1)}`);
-  const grid = [0, 1, 2, 3, 4].map(k => `<line x1="${L}" x2="${W - R}" y1="${Y(k * step)}" y2="${Y(k * step)}" stroke="${C.text}" stroke-opacity=".12"/><text x="${L - 10}" y="${Y(k * step) + 4}" font-size="11" text-anchor="end" ${FONT}>${k * step}</text>`).join('\n');
-  const labels = last.map((d, i) => i % 3 ? '' : `<text x="${X(i).toFixed(1)}" y="${H - 20}" font-size="11" text-anchor="middle" ${FONT}>${d.date.slice(8)}/${d.date.slice(5, 7)}</text>`).join('');
-  return card(W, H, 'Contributions in the last 31 days',
-    `<text x="${W / 2}" y="34" font-size="18" font-weight="600" text-anchor="middle" ${FONT}>${esc(user)}'s Contribution Graph</text>
-${grid}
-<polygon points="${X(0)},${Y(0)} ${pts.join(' ')} ${X(last.length - 1)},${Y(0)}" fill="${C.point}" fill-opacity=".5"/>
-<polyline points="${pts.join(' ')}" fill="none" stroke="${C.line}" stroke-width="3" stroke-linejoin="round"/>
-${pts.map(p => `<circle cx="${p.split(',')[0]}" cy="${p.split(',')[1]}" r="4" fill="${C.point}" stroke="${C.line}"/>`).join('')}
-${labels}`);
-}
-
-const [l, a] = await Promise.all([languages(), activity()]);
+const svg = await languages();
 fs.mkdirSync(out, { recursive: true });
-fs.writeFileSync(path.join(out, 'languages.svg'), l);
-fs.writeFileSync(path.join(out, 'activity.svg'), a);
-console.log('Cards gerados em', out);
+fs.writeFileSync(path.join(out, 'languages.svg'), svg);
+console.log('Card gerado em', out);
