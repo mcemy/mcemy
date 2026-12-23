@@ -3,10 +3,10 @@
 </div>
 
 <div align="center">
-  
+
 
   <a href="https://www.linkedin.com/in/emile-ferreira-21a776274" target="_blank">
-    <img src="https://img.shields.io/badge/CONNECT-LinkedIn-FFB3C1?style=for-the-badge&logo=linkedin&logoColor=2E2A25&labelColor=E8DCCF">
+    <img src="https://img.shields.io/badge/CONNECT-LinkedIn-FFD1DC?style=for-the-badge&logo=linkedin&logoColor=2E2A25&labelColor=E8DCCF">
   </a>
   <a href="https://github.com/mcemy?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/EXPLORE-Repositories-7AA6A1?style=for-the-badge&logo=github&logoColor=2E2A25&labelColor=E8DCCF">
@@ -15,8 +15,8 @@
 
 ---
 
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   ABOUT ME
 </h2>
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   MY EXPERIENCE
 </h3>
 
@@ -33,33 +33,35 @@ I enjoy building reliable web solutions and integrated flows, while constantly i
 front-end, back-end and automation skills.<br><br>
 
 <b>Core strengths:</b><br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
 Backend-first mindset with experience in REST APIs and data modeling.<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
 Hands-on with integrations, webhooks and workflow automation.<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/>
 Comfortable working across the stack when needed (front-end, back-end and infra support).
+
 </td>
 
 <td width="50%" valign="top">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   SKILLS
 </h3>
 
 <b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> WEB DESIGN</b><br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Modern Layouts &amp; Responsive Design<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Navigation &amp; Visual Storytelling<br><br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Modern Layouts &amp; Responsive Design<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Navigation &amp; Visual Storytelling<br><br>
 
 <b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> AUTOMATION &amp; TOOLS</b><br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Web Automation &amp; Bot Development<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> API Integration &amp; Script Building<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Workflow Optimization &amp; Low-Code Solutions<br><br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Web Automation &amp; Bot Development<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> API Integration &amp; Script Building<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Workflow Optimization &amp; Low-Code Solutions<br><br>
 
 <b><img src="https://freepngimg.com/thumb/painting/84774-square-art-pixel-rectangle-cat-hd-image-free-png.png" width="20" height="20" style="vertical-align:middle; margin-right:6px"> DEVELOPMENT</b><br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Full-Stack Development (Front-end + Back-end)<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Optimization &amp; Support<br>
-<img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Programming &amp; Architecture Design
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Full-Stack Development (Front-end + Back-end)<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Optimization &amp; Support<br>
+<img src="assets/heart.png" width="14" height="14" style="vertical-align:middle; margin-right:4px" alt="heart"/> Clean Programming &amp; Architecture Design
+
 </td>
 </tr>
 </table>
@@ -70,15 +72,15 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
 <tr>
 <td width="60%" valign="top" style="padding: 16px;">
 
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   TECH STACK
 </h2>
 
 <div align="center">
 <h3>Technologies &amp; Infrastructure</h3>
 
-<img src="https://img.shields.io/badge/JavaScript-FFB3C1?style=for-the-badge&logo=javascript&logoColor=2E2A25&labelColor=E8DCCF"/>
+<img src="https://img.shields.io/badge/JavaScript-FFD1DC?style=for-the-badge&logo=javascript&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/Node.js-7AA6A1?style=for-the-badge&logo=node.js&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/React-7AA6A1?style=for-the-badge&logo=react&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/Python-C7A7CC?style=for-the-badge&logo=python&logoColor=2E2A25&labelColor=E8DCCF"/>
@@ -87,8 +89,8 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
 <img src="https://img.shields.io/badge/Docker-C7A7CC?style=for-the-badge&logo=docker&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/Google_Cloud-C7A7CC?style=for-the-badge&logo=google-cloud&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/GitHub-7AA6A1?style=for-the-badge&logo=github&logoColor=2E2A25&labelColor=E8DCCF"/>
-<img src="https://img.shields.io/badge/AI_Prompting-FFB3C1?style=for-the-badge&logoColor=2E2A25&labelColor=E8DCCF"/>
-<img src="https://img.shields.io/badge/HTML5-FFB3C1?style=for-the-badge&logo=html5&logoColor=2E2A25&labelColor=E8DCCF"/>
+<img src="https://img.shields.io/badge/AI_Prompting-FFD1DC?style=for-the-badge&logoColor=2E2A25&labelColor=E8DCCF"/>
+<img src="https://img.shields.io/badge/HTML5-FFD1DC?style=for-the-badge&logo=html5&logoColor=2E2A25&labelColor=E8DCCF"/>
 <img src="https://img.shields.io/badge/CSS3-7AA6A1?style=for-the-badge&logo=css3&logoColor=2E2A25&labelColor=E8DCCF"/>
 </div>
 
@@ -96,16 +98,17 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
 
 <td width="40%" valign="top" style="padding: 16px;">
 
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   LANGUAGES
 </h2>
 
 <div align="center">
   <img
-  src="https://github-readme-stats-beryl-six-73.vercel.app/api/top-langs/?username=mcemy&layout=compact&langs_count=8&bg_color=FFE3EC&title_color=2E2A25&text_color=2E2A25&border_color=E8DCCF&cache_seconds=21600"
+  src="https://raw.githubusercontent.com/mcemy/mcemy/output/languages.svg"
   alt="Most Used Languages"
 />
+</div>
 
 </td>
 </tr>
@@ -113,9 +116,8 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
 
 ---
 
-
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   MY PROJECTS
 </h2>
 
@@ -125,7 +127,7 @@ Comfortable working across the stack when needed (front-end, back-end and infra 
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   <a href="https://github.com/mcemy/fnaf-inspired-overcooked-game">
     FNAF Game
     <img src="assets/icons8-funtime-freddy-48.png" width="22" height="22" style="vertical-align:middle; margin-left:6px" alt="Funtime Freddy icon"/>
@@ -137,7 +139,7 @@ correria e muita diversão.
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   <a href="https://github.com/mcemy/Texto-para-voz">
     Texto para Voz
     <img src="assets/automated-process_11253071.png" width="24" height="24" style="vertical-align:middle; margin-left:6px" alt="Automation icon"/>
@@ -153,8 +155,8 @@ Clean implementation focused on accessibility and usability.
 
 ---
 
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   BEYOND CODE
 </h2>
 
@@ -163,36 +165,37 @@ Clean implementation focused on accessibility and usability.
 <tr>
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/> FAVORITE GAMES
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/> FAVORITE GAMES
 </h3>
 
-<img src="https://img.icons8.com/?size=100&id=qoVHhaT2G6uG&format=png&color=F25081" width="48" alt="FNAF"/><br>
+<img src="https://img.icons8.com/?size=100&id=qoVHhaT2G6uG&format=png&color=FFD1DC" width="48" alt="FNAF"/><br>
 <b>FNAF</b><br>
 Five Nights at Freddy's<br><br>
-<img src="https://img.icons8.com/ios-filled/50/FFB3C1/the-sims.png" width="48" alt="The Sims"/><br>
+<img src="https://img.icons8.com/ios-filled/50/FFD1DC/the-sims.png" width="48" alt="The Sims"/><br>
 <b>THE SIMS</b><br>Creating stories through simulation
+
 </td>
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/> FAVORITE MUSICS
+  <img src="assets/heart.png" width="16" height="16" style="vertical-align:middle; margin-right:6px" alt="heart"/> FAVORITE MUSICS
 </h3>
 
 <table>
 <tr>
-<td align="center" width="200" style="padding: 8px;">
+<td align="center" valign="top" width="200" style="padding: 8px;">
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHN4bWM4cjl0bHJ6czV4M2FidWMwcXd2MnNseHp2NHplcWtqcXhnbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1vLHnnIiwUN7a/giphy.gif" width="80" height="80" alt="Poison Ivy"/><br>
-<b>Poison Ivy</b> - <i>Ivy</i><br>
+<b>Poison Ivy</b><br><i>Ivy</i><br>
 <a href="https://open.spotify.com/intl-pt/track/0A1bOmCvvxxn8oWToYzRrz?si=d5457125bc344c6d">
-<img src="https://img.shields.io/badge/▶-Spotify-FFB3C1?style=flat&logo=spotify&logoColor=2E2A25&labelColor=E8DCCF"/>
+<img src="https://img.shields.io/badge/▶-Spotify-FFD1DC?style=flat&logo=spotify&logoColor=2E2A25&labelColor=E8DCCF"/>
 </a>
 </td>
 
-<td align="center" width="200" style="padding: 8px;">
-<img src="https://b-ssl.duitang.com/uploads/item/201805/31/20180531232035_yhyvx.gif" width="80" height="80" alt="Princess of the Dawn"/><br>
-<b>Princess of the Dawn</b> - <i>Accept</i><br>
+<td align="center" valign="top" width="200" style="padding: 8px;">
+<img src="assets/princess-of-the-dawn.gif" width="80" height="80" alt="Princess of the Dawn"/><br>
+<b>Princess of the Dawn</b><br><i>Accept</i><br>
 <a href="https://open.spotify.com/intl-pt/track/2CgXyaryyuxl35iMlvanD8?si=7bab19975a294f6c">
-<img src="https://img.shields.io/badge/▶-Spotify-FFB3C1?style=flat&logo=spotify&logoColor=2E2A25&labelColor=E8DCCF"/>
+<img src="https://img.shields.io/badge/▶-Spotify-FFD1DC?style=flat&logo=spotify&logoColor=2E2A25&labelColor=E8DCCF"/>
 </a>
 </td>
 </tr>
@@ -204,13 +207,13 @@ Five Nights at Freddy's<br><br>
 
 ---
 
-<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFE3EC 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="https://art.pixilart.com/sr222a79ddbdaaws3.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
+<h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
+  <img src="assets/heart.png" width="18" height="18" style="vertical-align:middle; margin-right:6px" alt="heart"/>
   CONTRIBUTION ACTIVITY
 </h2>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mcemy&bg_color=FFE3EC&color=2E2A25&line=7AA6A1&point=FFB3C1&area=true&area_color=FFB3C1&title_color=2E2A25&hide_border=false&border_color=E8DCCF" alt="Contribution Graph"/>
+<img src="https://raw.githubusercontent.com/mcemy/mcemy/output/activity.svg" alt="Contribution Graph"/>
 </div>
 
 <br>
