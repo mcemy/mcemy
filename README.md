@@ -16,7 +16,7 @@
 ---
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   ABOUT ME
 </h2>
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/>
   MY EXPERIENCE
 </h3>
 
@@ -33,32 +33,32 @@ I build features end to end on an enterprise platform, from API rules to the scr
 Outside work, I make games and bots.
 
 <b>Core strengths:</b><br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/>
 Complex forms, with validation rules shared between front-end and back-end.<br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/>
 REST APIs, access rules and feature flags.<br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/>
 Automated tests, refactoring and tracking down tricky bugs.
 
 </td>
 
 <td width="50%" valign="top">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/>
   SKILLS
 </h3>
 
-<b><img src="assets/cat.png" width="24" align="absmiddle" alt="cat"/> FRONT-END</b><br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> React, TypeScript &amp; Vite<br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> Forms, Validation &amp; Responsive Layouts
+<b><img src="assets/cat-icon.png" width="20" height="20" align="absmiddle" alt="cat"/> FRONT-END</b><br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> React, TypeScript &amp; Vite<br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> Forms, Validation &amp; Responsive Layouts
 
-<b><img src="assets/cat.png" width="24" align="absmiddle" alt="cat"/> BACK-END</b><br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> Node.js, NestJS &amp; REST APIs<br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> Unit &amp; Integration Testing
+<b><img src="assets/cat-icon.png" width="20" height="20" align="absmiddle" alt="cat"/> BACK-END</b><br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> Node.js, NestJS &amp; REST APIs<br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> Unit &amp; Integration Testing
 
-<b><img src="assets/cat.png" width="24" align="absmiddle" alt="cat"/> AUTOMATION &amp; SIDE PROJECTS</b><br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> WhatsApp Bot with Scheduled Tasks<br>
-<img src="assets/heart.png" width="11" align="absmiddle" alt="heart"/> Online Co-op Browser Game (up to 8 players)
+<b><img src="assets/cat-icon.png" width="20" height="20" align="absmiddle" alt="cat"/> AUTOMATION &amp; SIDE PROJECTS</b><br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> WhatsApp Bot with Scheduled Tasks<br>
+<img src="assets/heart-icon.png" width="14" height="14" align="absmiddle" alt="heart"/> Online Co-op Browser Game (up to 8 players)
 
 </td>
 </tr>
@@ -71,7 +71,7 @@ Automated tests, refactoring and tracking down tricky bugs.
 <td width="60%" valign="top" style="padding: 16px;">
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   TECH STACK
 </h2>
 
@@ -97,7 +97,7 @@ Automated tests, refactoring and tracking down tricky bugs.
 <td width="40%" valign="top" style="padding: 16px;">
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px; margin-top:0;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   LANGUAGES
 </h2>
 
@@ -115,7 +115,7 @@ Automated tests, refactoring and tracking down tricky bugs.
 ---
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   MY PROJECTS
 </h2>
 
@@ -125,7 +125,7 @@ Automated tests, refactoring and tracking down tricky bugs.
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/>
   <a href="https://github.com/mcemy/fnaf-inspired-overcooked-game">
     FNAF Game
     <img src="assets/icons8-funtime-freddy-48.png" width="22" height="22" align="absmiddle" alt="Funtime Freddy icon"/>
@@ -137,7 +137,7 @@ correria e muita diversão.
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/>
   <a href="https://github.com/mcemy/Texto-para-voz">
     Texto para Voz
     <img src="assets/automated-process_11253071.png" width="24" height="24" align="absmiddle" alt="Automation icon"/>
@@ -154,7 +154,7 @@ Clean implementation focused on accessibility and usability.
 ---
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   BEYOND CODE
 </h2>
 
@@ -163,7 +163,7 @@ Clean implementation focused on accessibility and usability.
 <tr>
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/> FAVORITE GAMES
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/> FAVORITE GAMES
 </h3>
 
 <img src="https://img.icons8.com/?size=100&id=qoVHhaT2G6uG&format=png&color=FFD1DC" width="48" alt="FNAF"/><br>
@@ -176,7 +176,7 @@ Five Nights at Freddy's<br><br>
 
 <td align="center" width="50%" style="padding: 12px;">
 <h3>
-  <img src="assets/heart.png" width="14" align="absmiddle" alt="heart"/> FAVORITE MUSICS
+  <img src="assets/heart-icon.png" width="16" height="16" align="absmiddle" alt="heart"/> FAVORITE MUSICS
 </h3>
 
 <table>
@@ -206,7 +206,7 @@ Five Nights at Freddy's<br><br>
 ---
 
 <h2 style="text-align:left; background: linear-gradient(90deg, #FFFFFF 0%, #FFF0F5 100%); padding: 8px 12px; border-radius: 8px;">
-  <img src="assets/heart.png" width="16" align="absmiddle" alt="heart"/>
+  <img src="assets/heart-icon.png" width="18" height="18" align="absmiddle" alt="heart"/>
   CONTRIBUTION ACTIVITY
 </h2>
 
